@@ -1,0 +1,9 @@
+{
+  "name": "wong-tai-sin-fortune",
+  "private": true,
+  "description": "Static Wong Tai Sin fortune page. Entertainment reference only.",
+  "scripts": {
+    "build": "node scripts/build-page.js",
+    "test": "node --test tests/fortune-data.test.js"
+  }
+}
