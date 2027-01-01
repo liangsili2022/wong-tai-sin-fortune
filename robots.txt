@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# No Sitemap line yet. This repo has no public site origin
+# (GitHub Pages is not enabled). Add an absolute sitemap URL after launch.

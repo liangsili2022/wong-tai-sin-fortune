@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>黄大仙灵签｜在线求签与一百签解签</title>
+  <meta name="description" content="在线从一百支黄大仙灵签中求一支，查看签诗、签等、解曰和事业、财运、姻缘、身体释义。内容是整理稿，仅供娱乐和文化参考，不是啬色园黄大仙祠的官方签文。">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#f3ecdf">
+  <meta property="og:title" content="黄大仙灵签｜在线求签与一百签解签">
+  <meta property="og:description" content="在线求一支签，并阅读一百支签的签诗与解签。仅供娱乐和文化参考，不是祠内官方签文。">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "黄大仙灵签",
+      "description": "在线求黄大仙灵签，并阅读一百支签的签诗与解签。仅供娱乐和文化参考。",
+      "applicationCategory": "EntertainmentApplication",
+      "inLanguage": "zh-CN",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "CNY"
+      }
+    }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到主要内容</a>
+  <header class="site-header">
+    <p class="seal" aria-hidden="true">签</p>
+    <h1>黄大仙灵签</h1>
+    <p class="lede">从一百支签里求一支，阅读签诗和解签。心诚则灵，所求只作文化参考。</p>
+  </header>
+  <main id="main">
+    <section class="panel" aria-labelledby="drawTitle">
+      <h2 id="drawTitle">求签</h2>
+      <p id="drawHelp">点「求签」后，页面从一百支签中随机抽出一支。连续两次不会抽到同一支。</p>
+      <div class="stage" aria-hidden="true">
+        <div class="censer"></div>
+        <div class="stick" id="lotteryStick"><span id="stickNumber">?</span></div>
+      </div>
+      <p id="status" class="status" role="status">正在准备签文。</p>
+      <div class="actions">
+        <button type="button" id="drawBtn" class="btn btn-primary" disabled>签文加载中</button>
+        <button type="button" id="resetBtn" class="btn btn-secondary" hidden>再求一签</button>
+        <a class="btn btn-secondary" href="#catalog">查看全部签文</a>
+      </div>
+      <section id="result" class="result" hidden>
+        <h2 id="resultTitle" tabindex="-1"></h2>
+        <p id="resultLevel" class="level"></p>
+        <h3>签诗</h3>
+        <p id="resultPoem" class="poem"></p>
+        <h3>解曰</h3>
+        <p id="resultExplanation"></p>
+        <h3>释义</h3>
+        <p id="resultMeaning"></p>
+        <dl id="resultAspects" class="aspects"></dl>
+        <p><a id="resultCatalogLink" href="#catalog">在目录中打开这一签</a></p>
+        <p class="note">这是娱乐和文化参考，不能代替医疗、法律或财务决定。</p>
+      </section>
+    </section>
+
+    <section class="panel" aria-labelledby="faqTitle">
+      <h2 id="faqTitle">常见问题</h2>
+      <h3>怎样求签？</h3>
+      <p>打开本页，点「求签」。结果会显示签号、典故名、签等、签诗、解曰，以及事业、财运、姻缘和身体四项短释。也可以不求签，直接在<a href="#catalog">一百签目录</a>里按签号阅读。</p>
+      <h3>这些是祠里的官方签文吗？</h3>
+      <p>不是。本页使用一份一百签整理稿，签诗和签等尚未与啬色园黄大仙祠印本逐条核对。请不要把它当成祠内灵签或现实决策依据。</p>
+      <h3>为什么不按词语拆成很多网页？</h3>
+      <p>求财、姻缘、事业等分题，以及每一签单独成页，都还没做。当前正文集中在这一页，避免在签文未核对前批量堆出长尾页。</p>
+    </section>
+
+    <section class="panel" id="catalog" aria-labelledby="catalogTitle">
+      <h2 id="catalogTitle">一百签目录</h2>
+      <p>每一签都在下面。点开可看签诗和解签。不运行脚本时，目录仍然可以阅读。</p>
+      <ol class="catalog" id="catalogList">
+        @@CATALOG@@
+      </ol>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>黄大仙灵签整理稿，仅供娱乐和文化参考，不是啬色园黄大仙祠官方签文，也不构成任何建议。</p>
+  </footer>
+  <script type="application/json" id="fortune-data">@@FORTUNE_JSON@@</script>
+  <script src="script.js" defer></script>
+</body>
+</html>
